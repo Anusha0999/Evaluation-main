@@ -317,8 +317,7 @@ export const ConversationView = ({ chat }: { chat: ChatSummary }) => {
 				ref={bottomRef}
 				onScroll={(e) => {
 					const el = e.currentTarget;
-					const atBottom = el.scrollHeight - el.scrollTop - el.clientHeight < 120;
-
+					const atBottom = el.scrollHeight - el.scrollTop - el.clientHeight < 40;
 					stickToBottom.current = atBottom;
 
 					if (atBottom) setNewMessageCount(0);
